@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "72a48bf1dc3b50fd66784f7418eab1f4"
+API_KEY = ""
 BASE_URL = f"https://superheroapi.com/api/{API_KEY}"
 
 hero_name = input("Insert a superhero or supervillain name: ")
